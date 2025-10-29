@@ -1,0 +1,309 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: "Inconsolata", monospace;
+}
+body{
+    background-color: rgb(255, 255, 255);
+}
+h1{
+    font-family: "Playwrite AU QLD", cursive;
+}
+header{
+    width: 100%;
+    height: 60px;
+    background-color: rgba(235, 212, 184, 0.504);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+header i{
+    margin-right: 20px;
+    font-size: xx-large;
+    
+}
+header img{
+    height: 50px;
+    width: 30px;
+    border: 2px;
+    border-radius: 50px;
+    margin-left: 30px;
+    
+}
+.row{
+    width:100%;
+    height: 500px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    text-align: center;
+}
+#rotate:hover{
+    transform: rotate(180deg) scale(1.1);
+}
+/* From Uiverse.io by adamgiebl */ 
+button {
+  margin-top: 20px;  
+  font-size: 18px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  display: inline-block;
+  text-align: center;
+  font-weight: bold;
+  padding: 0.7em 2em;
+  border: 3px solid #00ff22;
+  border-radius: 2px;
+  position: relative;
+  box-shadow: 0 2px 10px rgba(220, 6, 167, 0.16), 0 3px 6px rgba(0, 0, 0, 0.1);
+  color: #0800ff;
+  text-decoration: none;
+  transition: 0.3s ease all;
+  z-index: 1;
+}
+
+button:before {
+  transition: 0.5s all ease;
+  position: absolute;
+  top: 0;
+  left: 50%;
+  right: 50%;
+  bottom: 0;
+  opacity: 0;
+  content: '';
+  background-color: #FF0072;
+  z-index: -1;
+}
+
+button:hover, button:focus {
+  color: white;
+}
+
+button:hover:before, button:focus:before {
+  transition: 0.5s all ease;
+  left: 0;
+  right: 0;
+  opacity: 1;
+}
+
+button:active {
+  transform: scale(0.9);
+}
+.snacks{
+  width: 100%;
+  height: 500px;
+  background-color: rgb(255, 255, 255);
+  justify-content: center;
+  align-items: center;
+  display: flex;
+}
+#se{
+  text-align: center;
+}
+.sn{
+  width: 250px;
+  height: 300px;
+  background-color: rgb(255, 255, 255);
+  margin: 20px;
+  border-radius: 20px;
+  /* display: flex; */
+}
+.sn img{
+  width: 200px;
+  height: 200px;
+  border-radius: 100%;
+  margin: 5px;
+}
+.sn h2{
+ text-align: center;
+}
+.sn1:hover{
+  transform: scaleX(1.3);
+}
+.snackimg{
+  width: 80%;
+  height: 350px;
+  background-color: rgb(255, 255, 255);
+  display: flex;
+  margin-left: 150px;
+}
+.snap img{
+  width: 600px;
+  height: 300px;
+  margin-top: 30px;
+  margin-left: 40px;
+}
+.snap h3{
+  text-align: center;
+  font-size: xx-large;
+  margin-top: 60px;
+   font-family: "Playwrite AU QLD", cursive;
+}
+.snap p{
+  font-size: larger;
+  margin-top: 80px;
+  margin-left: 50px;
+  text-align: left;
+  font-family: "Dancing Script", cursive;
+}
+/* From Uiverse.io by alexmaracinaru */ 
+.cta {
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+.cta span {
+  padding-bottom: 7px;
+  letter-spacing: 4px;
+  font-size: 14px;
+  padding-right: 15px;
+  text-transform: uppercase;
+}
+
+.cta svg {
+  transform: translateX(-8px);
+  transition: all 0.3s ease;
+}
+
+.cta:hover svg {
+  transform: translateX(0);
+}
+
+.cta:active svg {
+  transform: scale(0.9);
+}
+
+.hover-underline-animation {
+  position: relative;
+  color: black;
+  padding-bottom: 20px;
+}
+
+.hover-underline-animation:after {
+  content: "";
+  position: absolute;
+  width: 100%;
+  transform: scaleX(0);
+  height: 2px;
+  bottom: 0;
+  left: 0;
+  background-color: #000000;
+  transform-origin: bottom right;
+  transition: transform 0.25s ease-out;
+}
+
+.cta:hover .hover-underline-animation:after {
+  transform: scaleX(1);
+  transform-origin: bottom left;
+}
+.third{
+  width: 100%;
+  height: 500px;
+  background-color: rgb(255, 255, 255);
+  display: flex;
+  /* margin-top: 100px; */
+}
+.thirdd{
+  width: 250px;
+  height: 200px;
+  background-color: rgb(255, 255, 255);
+  /* display: flex; */
+  margin-left: 50px;
+  margin-right: 50px;
+  margin-top: 20px;
+  border: 10px solid;
+  border-color: rgb(239, 218, 239);
+}
+.thirdd img{
+  width: 250px;
+  height: 200px;
+  /* margin: 5px; */
+}
+h6{
+  margin-top: 20px;
+}
+/* .t p{
+  text-align: center;
+} */
+ .forth{
+  width: 100%;
+  height: 500px;
+  background-color: rgb(255, 255, 255);
+  display: flex;
+  /* margin-top: 100px; */
+}
+.forthh{
+  width: 250px;
+  height: 200px;
+  background-color: rgb(255, 255, 255);
+  /* display: flex; */
+  margin-left: 50px;
+  margin-right: 50px;
+  margin-top: 20px;
+  border: 10px solid;
+  border-color: rgb(239, 218, 239);
+}
+.forthh img{
+  width: 250px;
+  height: 200px;
+  /* margin: 5px; */
+}
+h6{
+  margin-top: 20px;
+}
+
+#th:hover{
+color: blueviolet;
+}
+#ft:hover{
+  color: blueviolet;
+}
+#rotate{
+  border-radius: 100%;
+  
+}
+.thirdd h5{
+  margin-top: 10px;
+  color: rgb(253, 0, 0);
+}
+.forthh h5{
+  margin-top: 10px;
+  color: rgb(253, 0, 0);
+}
+.footer{
+  width: 100%;
+  height: 300px;
+  background-color: rgb(22, 22, 22);
+}
+.footer-row{
+  width: 100%;
+  height: 400px;
+  border-color:#1b1a1a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #1b1a1a;
+}
+.footer-col{
+  width: 350px;
+  height: 350px;
+  background-color: #1b1a1a;
+  margin: 20px;
+  padding-left: 100px;
+}
+.footer-col h3{
+  color: aliceblue;
+  padding-top: 15px;
+}
+.footer-col h4{
+  align-items: first baseline;
+  color: aliceblue;
+}
+#ffh{
+  padding-top: 40px;
+  font-size: large;
+}
+.footer-col h5{
+  color: aliceblue;
+  padding-top: 20px;
+}
